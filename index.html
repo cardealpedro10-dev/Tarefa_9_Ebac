@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro de Clientes - CrudCrud</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Cadastro de Clientes</h1>
+
+    <form id="form-cliente">
+      <div class="campo">
+        <label for="nome">Nome</label>
+        <input
+          type="text"
+          id="nome"
+          name="nome"
+          placeholder="Digite o nome do cliente"
+          required
+        />
+      </div>
+
+      <div class="campo">
+        <label for="email">E-mail</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Digite o e-mail do cliente"
+          required
+        />
+      </div>
+
+      <button type="submit" id="btn-cadastrar">Cadastrar</button>
+    </form>
+
+    <section class="listagem">
+      <h2>Clientes Cadastrados</h2>
+      <ul id="lista-clientes"></ul>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
+
+ 
